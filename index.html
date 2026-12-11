@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ModaNova: ropa y accesorios de moda urbana para expresar tu propio estilo.">
+<title>ModaNova | Moda urbana & accesorios</title>
+<link rel="icon" href="img/logo.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header"><nav class="nav wrap" aria-label="Navegación principal">
+<a href="#inicio" class="brand"><img src="img/logo.svg" alt="Logotipo de ModaNova"></a>
+<button class="menu" aria-label="Abrir menú" aria-expanded="false">☰</button>
+<ul class="links"><li><a href="#inicio">Inicio</a></li><li><a href="#coleccion">Colección</a></li><li><a href="#nosotros">Sobre nosotros</a></li><li><a href="#contacto">Contacto</a></li></ul>
+<a class="nav-button" href="#coleccion">Ver colección ↗</a>
+</nav></header>
+<main>
+<section class="hero" id="inicio"><div class="hero-photo" role="img" aria-label="Ropa y accesorios de estilo urbano en tonos neutros y rosas"></div>
+<div class="wrap hero-copy"><p class="eyebrow">MODA URBANA · NUEVA TEMPORADA</p><h1>Tu estilo,<br><span>tus reglas.</span></h1><p>Ropa y accesorios para expresar quién eres. Encuentra prendas cómodas, actuales y fáciles de combinar.</p><a class="btn" href="#coleccion">Descubre la colección <b>→</b></a></div>
+<div class="hero-bottom wrap"><span>PRENDAS PARA CADA DÍA</span><span>ESTILO SIN COMPLICACIONES</span><span>MODANOVA 2026</span></div></section>
+<section class="benefits"><div class="wrap benefit-grid"><div><b>↗</b><span><strong>Envío rápido</strong><small>Entrega en 48–72 h</small></span></div><div><b>♡</b><span><strong>Compra segura</strong><small>Pago protegido</small></span></div><div><b>↔</b><span><strong>Devoluciones fáciles</strong><small>Compra con tranquilidad</small></span></div><div><b>✧</b><span><strong>Estilo para ti</strong><small>Prendas versátiles</small></span></div></div></section>
+<section class="section wrap" id="coleccion"><div class="kicker">01 / NUESTRA COLECCIÓN</div><div class="heading"><h2>Encuentra tu <span>nuevo favorito.</span></h2><p>Una selección pensada para acompañarte todos los días.</p></div>
+<div class="products">
+<article class="product"><img src="img/ropa-mujer.jpg" alt="Selección de prendas de moda en tonos neutros"><div><h3>Ropa</h3><p>Básicos y tendencias para combinar a tu manera.</p><a href="#contacto">Ver selección ↗</a></div></article>
+<article class="product"><img src="img/accesorios.jpg" alt="Accesorios de moda para completar un conjunto"><div><h3>Accesorios</h3><p>Pequeños detalles que transforman cualquier look.</p><a href="#contacto">Ver selección ↗</a></div></article>
+<article class="product"><img src="img/looks.jpg" alt="Inspiración de conjuntos de estilo urbano"><div><h3>Looks completos</h3><p>Ideas sencillas para encontrar tu propio estilo.</p><a href="#contacto">Ver selección ↗</a></div></article>
+</div></section>
+<section class="about section" id="nosotros"><div class="wrap about-grid"><div class="video"><video controls preload="metadata" poster="img/portada-moda.jpg"><source src="media/video-modanova.mp4" type="video/mp4">Tu navegador no puede reproducir este vídeo.</video><small>MODANOVA · VÍDEO DE PRESENTACIÓN</small></div><div><div class="kicker">02 / SOBRE MODANOVA</div><h2>La moda es una forma de <span>expresarte.</span></h2><p>ModaNova es una tienda de moda urbana creada para quienes buscan comodidad, personalidad y prendas fáciles de llevar. Queremos que disfrutes eligiendo ropa que encaje contigo, sin complicaciones y a tu manera.</p><a class="btn" href="#contacto">Conócenos mejor <b>→</b></a></div></div></section>
+<section class="song section wrap"><div><div class="kicker">03 / NUESTRA CANCIÓN</div><h2>Un ritmo con <span>estilo propio.</span></h2><p>Hemos creado un pequeño jingle original para representar la energía de ModaNova.</p><a class="lyrics" href="media/letra-cancion.txt" target="_blank">Leer la letra de la canción ↗</a></div><div class="player"><div class="disc">♫</div><div class="track"><strong>Tu estilo, tus reglas</strong><small>ModaNova · Canción original</small><audio controls preload="none"><source src="media/cancion-original-modanova.mp3" type="audio/mpeg"><source src="media/cancion-original-modanova.wav" type="audio/wav">Tu navegador no puede reproducir el audio.</audio></div></div></section>
+<section class="contact" id="contacto"><div class="wrap contact-inner"><div><p class="eyebrow">¿LISTA PARA RENOVAR TU ESTILO?</p><h2>Tu próximo look<br>empieza aquí.</h2></div><a class="btn btn-light" href="mailto:hola@modanova.example?subject=Consulta%20ModaNova">Contacta con nosotros ↗</a></div></section>
+</main>
+<footer class="footer"><div class="wrap foot-top"><img src="img/logo.svg" alt="Logotipo de ModaNova"><p>Tu estilo, tus reglas.</p><a href="#inicio">Volver arriba ↑</a></div><div class="wrap foot-bottom"><span>© 2026 ModaNova · Proyecto académico</span><span>Moda urbana & accesorios</span></div></footer>
+<script>
+const menu=document.querySelector('.menu'), links=document.querySelector('.links');
+menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});
+document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false');}));
+</script>
+</body></html>

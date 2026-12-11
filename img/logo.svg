@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 90" role="img" aria-labelledby="t d">
+<title id="t">ModaNova</title><desc id="d">Logotipo de ModaNova, tienda de moda urbana y accesorios.</desc>
+<rect x="4" y="5" width="75" height="75" rx="20" fill="#c92d69"/>
+<path d="M22 29h39v39H22z M18 29l23-18 24 18 M41 11v57" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"/>
+<text x="96" y="56" fill="#24202a" font-family="Arial,sans-serif" font-size="42" font-weight="700">Moda<tspan fill="#c92d69">Nova</tspan></text>
+</svg>

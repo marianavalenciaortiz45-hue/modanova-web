@@ -1,0 +1,24 @@
+MODANOVA — WEB ACADÉMICA
+Autora: Mariana Valencia Ortiz
+
+Archivos:
+- index.html: portada y estructura.
+- style.css: diseño adaptable a ordenador y móvil.
+- img/: logotipo SVG y fotografías/recursos gráficos.
+- media/video-modanova.mp4: vídeo de presentación.
+- media/cancion-original-modanova.mp3 y .wav: jingle instrumental original.
+- media/letra-cancion.txt: letra original de la canción.
+
+Para abrir: abre esta carpeta en Visual Studio Code y ejecuta index.html con Live Server o en un navegador.
+
+IMPORTANTE SOBRE LA ACTIVIDAD:
+La práctica indica que el recurso de audio debe realizarse mediante Boopy.me. La canción incluida es una composición instrumental original creada para esta práctica, pero no se ha exportado desde Boopy.me. Para cumplir literalmente el requisito, debes crear allí una versión con la letra incluida, descargarla y sustituir el audio conservando el nombre del archivo (o actualizar la ruta en index.html).
+
+PUBLICACIÓN:
+1. Crea un repositorio público llamado modanova-web.
+2. Sube index.html, style.css, img/ y media/.
+3. En GitHub entra en Settings > Pages.
+4. Selecciona Deploy from a branch, rama main y carpeta /root.
+5. Guarda y espera a que GitHub genere la URL pública.
+6. Comprueba la web desde otro navegador/ventana privada.
+7. Añade la URL real a la memoria. No se ha inventado ninguna URL.
